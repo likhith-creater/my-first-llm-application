@@ -1,61 +1,18 @@
-# my-first-llm-application
-Build my first Large Language Model (LLM) application using Python, Streamlit, and Google Gemini API. Explore Generative AI, API integration, prompt processing, and AI-generated responses.
-# 🤖 My First LLM Application
+# My First LLM Application 🤖
 
-### Building My First AI Application Using Large Language Models
+A beginner-friendly chat application built with Python, Streamlit, and Google's Gemini API.
 
-## 📌 About the Project
+## Features
+- Chat-style interface
+- Sends user prompts to Gemini
+- Displays AI-generated answers
+- Keeps conversation visible during the current app session
+- Clear conversation button
+- API key stored outside the source code
 
-This project marks my first practical implementation of a Large Language Model (LLM) application.
-
-I developed an interactive AI assistant using Python, Streamlit, and Google's Gemini API.
-
-The application allows users to enter questions and receive intelligent, AI-generated responses through an LLM.
-
-## 🎯 Objectives
-
-- Understand how Large Language Models work.
-- Learn how to integrate LLMs into Python applications.
-- Understand API communication.
-- Explore Generative AI.
-- Build a simple interactive AI assistant.
-
-## 🚀 Features
-
-- Interactive AI chat interface.
-- User prompt input.
-- AI-generated responses.
-- Google Gemini API integration.
-- Conversation display.
-- Error handling.
-- Secure API key management.
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Application development |
-| Streamlit | User interface |
-| Google Gemini | Large Language Model |
-| Google Gen AI SDK | API integration |
-| Python Dotenv | Environment variable management |
-
-## 🧠 Concepts Learned
-
-1. Introduction to Large Language Models (LLMs).
-2. Transformer Architecture fundamentals.
-3. GPT and Gemini fundamentals.
-4. Prompt and response processing.
-5. Generative AI.
-6. LLM API integration.
-7. Environment variables.
-8. AI application development.
-
-## 📂 Project Structure
-
+## Project structure
 ```text
 my-first-llm-application/
-│
 ├── main.py
 ├── .env.example
 ├── .gitignore
@@ -63,45 +20,47 @@ my-first-llm-application/
 └── README.md
 ```
 
-## ⚙️ Installation
+## Setup
 
-Clone the repository:
+1. Install Python.
+2. Open this folder in VS Code.
+3. Create and activate a virtual environment (recommended):
 
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+   **Windows**
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\activate
+   ```
 
-Install dependencies:
+4. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-```bash
-pip install -r requirements.txt
-```
+5. Get a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey).
+6. Copy `.env.example` and rename the copy to `.env`.
+7. Put your key in `.env`:
+   ```env
+   GEMINI_API_KEY=your_real_key_here
+   GEMINI_MODEL=gemini-3.8-flash
+   ```
 
-Create a `.env` file and configure your Gemini API key:
+8. Run:
+   ```bash
+   streamlit run main.py
+   ```
 
-```env
-GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=your_available_model
-```
+If the default model is unavailable to your API project, set `GEMINI_MODEL` to a model currently available to your account.
 
-Run the application:
+## Security
+- Never commit `.env` or share your API key.
+- If a key is accidentally pushed to GitHub, revoke it and create a new one.
 
-```bash
-streamlit run main.py
-```
+## Learning outcomes
+- What an LLM API does
+- How Python sends a prompt to a hosted model
+- How to read the generated response
+- Basic Streamlit UI and session state
+- Environment variables and API-key safety
 
-## 📚 Learning Outcome
-
-Through this project, I learned how to connect a Python application with an existing Large Language Model using an API and generate intelligent responses.
-
-This project helped me understand the practical implementation of LLMs beyond theoretical concepts.
-
-## 👨‍💻 Author
-
-**Likhith R.**  
-ISE | 5th Semester  
-Don Bosco Institute of Technology, Bengaluru
-
----
-
-### LEARN – VISUALIZE – DEVELOP – EXECUTE 🚀
+**LEARN – VISUALIZE – DEVELOP – EXECUTE**
